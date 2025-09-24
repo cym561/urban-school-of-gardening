@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lugrasimo&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Urban Garden Admissions</title>
+</head>
+<body class="bg-black text-white font-sans">
+
+  <div class="max-w-4xl mx-auto py-12 px-6 md:px-12">
+    <h1 class="text-4xl md:text-5xl font-lugrasimo text-green-800 text-center mb-4">URBAN GARDEN ADMISSIONS FORM</h1>
+    <p class="text-center text-orange-500 mb-10">Enter your admission information below</p>
+
+    <form id="admissionsForm" class="space-y-6 bg-black/70 p-6 md:p-10 rounded-2xl shadow-lg">
+      
+      <!-- Name -->
+      <div class="space-y-2">
+        <label class="block text-orange-500 font-semibold">Name</label>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <input type="text" placeholder="First Name" required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+          <input type="text" placeholder="Middle Initial" class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+          <input type="text" placeholder="Last Name" required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+        </div>
+      </div>
+
+      <!-- Birth Date -->
+      <div class="space-y-2">
+        <label class="block text-orange-500 font-semibold">Birth Date</label>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <select required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+            <option value="">Please select a month</option>
+            <option>January</option><option>February</option><option>March</option>
+            <option>April</option><option>May</option><option>June</option>
+            <option>July</option><option>August</option><option>September</option>
+            <option>October</option><option>November</option><option>December</option>
+          </select>
+          <select required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+            <option value="">Please select a day</option>
+            ${Array.from({length:31}, (_,i)=>`<option>${i+1}</option>`).join('')}
+          </select>
+          <select required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+            <option value="">Please select a year</option>
+            ${Array.from({length:28}, (_,i)=>`<option>${1981+i}</option>`).join('')}
+          </select>
+        </div>
+      </div>
+
+      <!-- Gender -->
+      <div class="space-y-2">
+        <label class="block text-orange-500 font-semibold">Gender</label>
+        <div class="flex gap-6 items-center">
+          <label class="flex items-center gap-2"><input type="radio" name="gender" value="Male" required class="accent-orange-500">Male</label>
+          <label class="flex items-center gap-2"><input type="radio" name="gender" value="Female" required class="accent-orange-500">Female</label>
+        </div>
+      </div>
+
+      <!-- Country -->
+      <div class="space-y-2">
+        <label class="block text-orange-500 font-semibold">Country of Citizenship</label>
+        <select required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+          <option value="">Please Select</option>
+          <option>Afghanistan</option><option>Argentina</option><option>Australia</option>
+          <option>Brazil</option><option>Canada</option><option>China</option>
+          <option>Egypt</option><option>France</option><option>Germany</option>
+          <option>India</option><option>Indonesia</option><option>Italy</option>
+          <option>Japan</option><option>Kenya</option><option>Mexico</option>
+          <option>Nigeria</option><option>Pakistan</option><option>Russia</option>
+          <option>South Africa</option><option>South Korea</option><option>Spain</option>
+          <option>Sweden</option><option>Turkey</option><option>United Kingdom</option>
+          <option>United States</option>
+        </select>
+      </div>
+
+      <!-- Contact -->
+      <div class="space-y-2">
+        <label class="block text-orange-500 font-semibold">Phone</label>
+        <input type="tel" placeholder="000-000-0000" required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+      </div>
+
+      <div class="space-y-2">
+        <label class="block text-orange-500 font-semibold">E-mail Address</label>
+        <input type="email" placeholder="marvis@mail.com" required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+      </div>
+
+      <!-- Mailing Address -->
+      <div class="space-y-2">
+        <label class="block text-orange-500 font-semibold">Mailing Address</label>
+        <input type="text" placeholder="Street Address" required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+        <input type="text" placeholder="Street Address Line 2" class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <input type="text" placeholder="City" required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+          <input type="text" placeholder="State/Province" required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+          <input type="text" placeholder="Postal / Zip Code" required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+        </div>
+      </div>
+
+      <!-- Emergency Contact -->
+      <div class="space-y-2">
+        <label class="block text-orange-500 font-semibold">Emergency Contact</label>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <input type="text" placeholder="First Name" required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+          <input type="text" placeholder="Last Name" required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+        </div>
+        <label class="block text-orange-500 font-semibold">Relationship</label>
+        <input type="text" required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+        <label class="block text-orange-500 font-semibold">Email</label>
+        <input type="email" placeholder="marvis@mail.com" required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+        <label class="block text-orange-500 font-semibold">Phone Number</label>
+        <input type="tel" placeholder="000-000-0000" required class="w-full px-4 py-2 rounded-lg bg-black border border-green-800 focus:outline-none focus:ring-2 focus:ring-orange-500">
+      </div>
+
+      <!-- Languages -->
+      <div class="space-y-2">
+        <label class="block text-orange-500 font-semibold">Do you speak any languages other than English?</label>
+        <div class="flex gap-6 items-center">
+          <label class="flex items-center gap-2"><input type="radio" name="languages" value="Yes" required class="accent-orange-500">Yes</label>
+          <label class="flex items-center gap-2"><input type="radio" name="languages" value="No" required class="accent-orange-500">No</label>
+        </div>
+      </div>
+
+      <!-- Submit -->
+      <div class="text-center">
+        <button type="submit" class="bg-orange-500 hover:bg-green-800 text-black font-semibold px-8 py-3 rounded-lg transition-all duration-300">Submit</button>
+      </div>
+
+    </form>
+  </div>
+
+
+  <a href="index.html" class="fixed bottom-6 right-6 bg-green-800 hover:bg-orange-500 text-white font-semibold px-5 py-3 rounded-full shadow-lg transition-all duration-300 flex items-center gap-2">
+    🏠 Home
+  </a>
+</body>
+</html>

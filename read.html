@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Lugrasimo&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Urban Garden Courses</title>
+
+  <style>
+    /* Animations */
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    .fade-in-up { animation: fadeInUp 1s ease forwards; }
+
+    .hover-scale:hover { transform: scale(1.03); transition: transform 0.3s ease; }
+  </style>
+</head>
+<body class="bg-black text-white font-sans">
+
+  <!-- Navbar -->
+  <header class="fixed w-full bg-black/90 backdrop-blur-md z-50">
+    <div class="max-w-7xl mx-auto flex items-center justify-between p-4">
+      <h1 class="text-3xl font-dancing-script text-orange-500 fade-in-up">Urban Garden<span class="text-green-800">®</span></h1>
+      <nav>
+        <div class="md:hidden">
+          <button id="mobile-menu-btn" class="flex flex-col gap-1">
+            <span class="block w-6 h-0.5 bg-orange-500"></span>
+            <span class="block w-6 h-0.5 bg-orange-500"></span>
+            <span class="block w-6 h-0.5 bg-orange-500"></span>
+          </button>
+        </div>
+        <ul id="nav-links" class="hidden md:flex gap-8 font-semibold">
+          <li><a href="courses.html" class="hover:text-orange-500 transition">Home</a></li>
+          <li><a href="about.html" class="hover:text-orange-500 transition">About</a></li>
+          <li><a href="#read.html" class="hover:text-orange-500 transition">Services</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Courses Section -->
+  <main class="pt-24 max-w-7xl mx-auto px-6 space-y-16">
+
+    <!-- Urban Farming Card -->
+    <section class="fade-in-up bg-black/70 p-6 rounded-xl shadow-lg hover:shadow-2xl hover-scale space-y-4">
+      <h3 class="text-3xl md:text-4xl font-lugrasimo text-green-800">Urban Farming Course: Grow Your Future in the City 🌱</h3>
+
+      <div class="grid md:grid-cols-3 gap-6 items-start">
+        <div class="md:col-span-1">
+          <img src="veg3.jpeg" alt="Urban Farming" class="w-full h-48 object-cover rounded-lg shadow-lg">
+          <img src="veg5.jpeg" alt="Urban Farming Benefits" class="w-full h-48 object-cover rounded-lg shadow-lg mt-4">
+        </div>
+        <div class="md:col-span-2 space-y-4 text-white leading-relaxed">
+          <p>
+            Discover the transformative world of urban farming with our comprehensive course! Whether you’re a city dweller dreaming of fresh produce, an eco-enthusiast aiming to reduce your carbon footprint, or an aspiring entrepreneur looking to start a sustainable venture, this course is designed for you.
+          </p>
+          <p>
+            <strong>Growing Techniques</strong>: Master soil-based and hydroponic farming tailored for urban spaces. <br>
+            <strong>Space Optimization</strong>: Turn balconies, rooftops, and small yards into lush, productive gardens. <br>
+            <strong>Sustainability Practices</strong>: Learn eco-friendly methods that conserve resources and promote biodiversity. <br>
+            <strong>Business Basics</strong>: Explore opportunities to monetize your harvest through local markets and farm-to-table ventures.
+          </p>
+          <p>
+            <strong>Benefits of Urban Farming</strong>: <br>
+            <strong>Healthier Lifestyle</strong>: Enjoy fresh, organic produce right at your fingertips. <br>
+            <strong>Environmental Impact</strong>: Reduce food miles and contribute to a greener city. <br>
+            <strong>Community Building</strong>: Foster connections by sharing your harvest and knowledge with neighbors. <br>
+            <strong>Skill Development</strong>: Gain hands-on experience in farming, problem-solving, and sustainability.
+          </p>
+          <p>
+            Ready to dig in? <a href="apply.html" class="text-orange-500 font-semibold hover:underline">Enroll now</a> and start cultivating your urban oasis.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Urban Flower Farming Card -->
+    <section class="fade-in-up bg-black/70 p-6 rounded-xl shadow-lg hover:shadow-2xl hover-scale space-y-4">
+      <h3 class="text-3xl md:text-4xl font-lugrasimo text-green-800">Urban Flower Farming: Bloom Where You’re Planted 🌸</h3>
+
+      <div class="grid md:grid-cols-3 gap-6 items-start">
+        <div class="md:col-span-1">
+          <img src="flower1.jpeg" alt="Flower Farming" class="w-full h-48 object-cover rounded-lg shadow-lg">
+          <img src="flower4.jpeg" alt="Flower Farming Benefits" class="w-full h-48 object-cover rounded-lg shadow-lg mt-4">
+        </div>
+        <div class="md:col-span-2 space-y-4 text-white leading-relaxed">
+          <p>
+            Turn your passion for flowers into a thriving venture with our Urban Flower Farming course! Whether you want to create a stunning personal garden, beautify your community, or start a profitable floral business, this course equips you with the skills and knowledge to cultivate vibrant blooms in even the smallest urban spaces.
+          </p>
+          <p>
+            <strong>Flower Selection</strong>: Discover the best flowers for urban environments, from perennials to seasonal blooms. <br>
+            <strong>Space-Savvy Growing</strong>: Maximize small spaces like rooftops, balconies, and courtyards. <br>
+            <strong>Sustainable Practices</strong>: Grow stunning flowers without harming the environment. <br>
+            <strong>Floral Business Tips</strong>: Explore creative ways to sell your blooms, from farmer’s markets to floral design businesses.
+          </p>
+          <p>
+            <strong>Benefits of Urban Flower Farming</strong>: <br>
+            <strong>Beautify Your Space</strong>: Transform your urban environment into a colorful sanctuary. <br>
+            <strong>Stress Relief</strong>: Experience the therapeutic benefits of tending to flowers. <br>
+            <strong>Income Opportunities</strong>: Generate additional income through flower sales or workshops. <br>
+            <strong>Environmental Positivity</strong>: Support pollinators and green your city. <br>
+            <strong>Community Engagement</strong>: Share beauty and joy with your neighbors.
+          </p>
+          <p>
+            <a href="apply.html" class="text-orange-500 font-semibold hover:underline">Enroll now</a> and grow your passion for flowers into something extraordinary.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Backyard Urban Gardening Card -->
+    <section class="fade-in-up bg-black/70 p-6 rounded-xl shadow-lg hover:shadow-2xl hover-scale space-y-4">
+      <h3 class="text-3xl md:text-4xl font-lugrasimo text-green-800">Backyard Urban Gardening: Transform Your Space, Transform Your Life 🌿</h3>
+
+      <div class="grid md:grid-cols-3 gap-6 items-start">
+        <div class="md:col-span-1">
+          <img src="back3.jpeg" alt="Backyard Gardening" class="w-full h-48 object-cover rounded-lg shadow-lg">
+          <img src="back4.jpeg" alt="Backyard Gardening Benefits" class="w-full h-48 object-cover rounded-lg shadow-lg mt-4">
+        </div>
+        <div class="md:col-span-2 space-y-4 text-white leading-relaxed">
+          <p>
+            Unlock the potential of your backyard with our Backyard Urban Gardening course! Whether you have a small yard, a patio, or even just a corner of green space, this course will guide you in creating a thriving garden that provides fresh produce, vibrant flowers, and a peaceful retreat—all while contributing to a sustainable lifestyle.
+          </p>
+          <p>
+            <strong>Garden Planning</strong>: Design a backyard layout that maximizes space and sunlight. <br>
+            <strong>Crop Selection</strong>: Discover which vegetables, herbs, and fruits thrive in urban backyards. <br>
+            <strong>Eco-Friendly Gardening</strong>: Learn sustainable practices like composting and rainwater harvesting. <br>
+            <strong>Seasonal Growing</strong>: Master year-round gardening techniques.
+          </p>
+          <p>
+            <strong>Benefits of Backyard Urban Gardening</strong>: <br>
+            <strong>Fresh and Healthy Food</strong>: Grow your own organic produce. <br>
+            <strong>Cost Savings</strong>: Reduce grocery bills. <br>
+            <strong>Stress Reduction</strong>: Reconnect with nature. <br>
+            <strong>Environmental Impact</strong>: Improve air quality and create a greener community. <br>
+            <strong>Family and Community Bonding</strong>: Share the joys of gardening with loved ones.
+          </p>
+          <p>
+            <a href="apply.html" class="text-orange-500 font-semibold hover:underline">Enroll now</a> and watch your backyard grow into something extraordinary!
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="bg-green-800 py-12 px-6 text-center rounded-xl fade-in-up">
+      <h3 class="text-3xl font-bold text-orange-500 mb-4">Contact Us</h3>
+      <p class="text-white text-lg leading-relaxed">
+        P.O box 2254 Farab street <br>
+        <a href="mailto:singocynthia38@gmail.com" class="underline hover:text-orange-500">singocynthia38@gmail.com</a> <br>
+        +27677130260
+      </p>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-black py-6 text-center text-white fade-in-up mt-12">
+    <p>This project was coded by Singo Cynthia and is on 
+      <a href="http://github.com/cym561/urban-garden" class="text-orange-500 hover:text-green-800">Github</a> and hosted on 
+      <a href="http://singo-cynthia-garden-projecy.netlify.app/" class="text-orange-500 hover:text-green-800">Netlify</a>
+    </p>
+    <p class="mt-2">&copy; 2025 Urban Garden School | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const nav = document.getElementById('nav-links');
+    btn.addEventListener('click', () => nav.classList.toggle('hidden'));
+  </script>
+
+</body>
+</html>
